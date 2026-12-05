@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute",
+    "module": "sapp-java",
+    "version": "0.2.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "sapp-java-0.2.7.jar",
+          "url": "sapp-java-0.2.7.jar",
+          "size": 93039,
+          "sha512": "60275cd96803556e63b9fa0d8c805b9fdf5339d01960756703c92fa89975ef0fbc642d834394908eb452da416aae9a71df14dd9a11b880047f68c218b4add3f4",
+          "sha256": "3fd53b3f47e667ad3f844d2cd2f050c45827f7315a93a9c9951b3d1f628ad564",
+          "sha1": "7ea1f41a2743665e2babd9c5455686a39cf198f3",
+          "md5": "0fa5aa73529778a00a5b4d06bc4e3e05"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sapp-java-0.2.7.jar",
+          "url": "sapp-java-0.2.7.jar",
+          "size": 93039,
+          "sha512": "60275cd96803556e63b9fa0d8c805b9fdf5339d01960756703c92fa89975ef0fbc642d834394908eb452da416aae9a71df14dd9a11b880047f68c218b4add3f4",
+          "sha256": "3fd53b3f47e667ad3f844d2cd2f050c45827f7315a93a9c9951b3d1f628ad564",
+          "sha1": "7ea1f41a2743665e2babd9c5455686a39cf198f3",
+          "md5": "0fa5aa73529778a00a5b4d06bc4e3e05"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sapp-java-0.2.7-sources.jar",
+          "url": "sapp-java-0.2.7-sources.jar",
+          "size": 50974,
+          "sha512": "b44bb7a85a9fa696d215dee8bed7d08aeb3af4a4aca07395dc1122bd8acd524e15a6d9b09dca2be54cc260769e15a60ba9d87efad8c998adc3a6621aafd8d0d7",
+          "sha256": "60b5c528e0de9be8c5abd8cb870aaa1240959d0dee723b1655f28e997511e1b9",
+          "sha1": "e69b76fc5d38916d1084a44eb651ff73e6ddff15",
+          "md5": "3016c75803bcd57cf62fcd007c54c5fd"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sapp-java-0.2.7-javadoc.jar",
+          "url": "sapp-java-0.2.7-javadoc.jar",
+          "size": 269478,
+          "sha512": "a1809219bf6f9cf6062f782095bd8de137f8d3c1043d0ec656714391dd90ef4c2b9d292b47a4f7094e7bc864499317da47bfab149ccc3209a3ab7726f37ff61a",
+          "sha256": "32c030ed0685ca4a138a8ae656144f5421ea02b14327e5ee3c3df90cd576f247",
+          "sha1": "9b92cccbd2340653765fd93701e07cbc508a29ff",
+          "md5": "bb1bce8a81747984bdb24778aa642fd0"
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@
     <IsPackable>false</IsPackable>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Superroute.SApp.WinForms" Version="0.2.6" />
+    <PackageReference Include="Superroute.SApp.WinForms" Version="0.2.7" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="../wpf/ExampleSetup.cs" Link="ExampleSetup.cs" />

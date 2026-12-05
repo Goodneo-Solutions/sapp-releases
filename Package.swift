@@ -14,13 +14,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SApp",
-            url: "https://github.com/Goodneo-Solutions/sapp-releases/releases/download/0.2.6/SApp.xcframework.zip",
-            checksum: "a85efeb84d76d9e4adfa049b12dd320da9afde61cc2482677813bf97923417cd"
+            url: "https://github.com/Goodneo-Solutions/sapp-releases/releases/download/0.2.7/SApp.xcframework.zip",
+            checksum: "6ca1a830a775df4d525c172c7813774355ed96fcd46ea1864ea910330c94fd87"
         ),
         .binaryTarget(
             name: "SAppUI",
-            url: "https://github.com/Goodneo-Solutions/sapp-releases/releases/download/0.2.6/SAppUI.xcframework.zip",
-            checksum: "cefaa14c452c7e0b65fcf4ae0f810b523aa7ed998fec4967068164ef8f04b199"
+            url: "https://github.com/Goodneo-Solutions/sapp-releases/releases/download/0.2.7/SAppUI.xcframework.zip",
+            checksum: "cde03d9f18927df4c1fb555042b9062a2bc283d6c0d5fbb51da60ef64d90f7a4"
         ),
     ]
 )

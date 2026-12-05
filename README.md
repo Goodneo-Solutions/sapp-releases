@@ -23,24 +23,24 @@ PHP: [Goodneo-Solutions/sapp-php](https://github.com/Goodneo-Solutions/sapp-php)
 
 | Package | Platform | Status |
 |---|---|---|
-| [`@superrouteca/sapp`](https://www.npmjs.com/package/@superrouteca/sapp) | JavaScript and TypeScript: web, Node 20+, React Native | 0.2.6 |
-| [`@superrouteca/sapp-react`](https://www.npmjs.com/package/@superrouteca/sapp-react) | React: provider and hooks | 0.2.6 |
-| [`@superrouteca/sapp-react-native`](https://www.npmjs.com/package/@superrouteca/sapp-react-native) | React Native: hooks, secure token store | 0.2.6 |
-| [`sapp`](https://pub.dev/packages/sapp) | Dart and Flutter | 0.2.6 |
-| [`SApp`](https://github.com/Goodneo-Solutions/sapp-releases) (Swift Package Manager) | iOS 15+, macOS 12+ | 0.2.6 |
-| [`ca.superroute:sapp` / `sapp-android`](https://github.com/Goodneo-Solutions/sapp-releases) (Maven) | Kotlin on the JVM and Android 7+ | 0.2.6 |
-| [`Superroute.SApp`](https://www.nuget.org/packages/Superroute.SApp) (NuGet) | .NET 8: Windows apps and servers | 0.2.6 |
-| [`superroute-sapp`](https://pypi.org/project/superroute-sapp/) (PyPI, `import sapp`) | Python 3.9+: servers and scripts | 0.2.6 |
-| [`superroute/sapp`](https://packagist.org/packages/superroute/sapp) (Packagist) | PHP 8.1+: servers | 0.2.6 |
-| [`github.com/Goodneo-Solutions/sapp-releases/go`](https://github.com/Goodneo-Solutions/sapp-releases/tree/main/go) | Go 1.21+: servers | 0.2.6 |
-| [`ca.superroute:sapp-java`](https://github.com/Goodneo-Solutions/sapp-releases) (Maven) | Java 17+: servers, no dependencies | 0.2.6 |
-| [`sapp_ui`](https://pub.dev/packages/sapp_ui) | Flutter UI kit: sign-in, notifications, wallet, orders, returns, store, group buy, driver | 0.2.6 |
-| [`@superrouteca/sapp-ui`](https://www.npmjs.com/package/@superrouteca/sapp-ui) | Web UI kit: the same components as custom elements | 0.2.6 |
-| `@superrouteca/sapp-react/ui` | React components over the web UI kit | 0.2.6 |
-| [`SAppUI`](https://github.com/Goodneo-Solutions/sapp-releases) (Swift Package Manager) | SwiftUI UI kit: iOS 15+, macOS 12+ | 0.2.6 |
-| [`ca.superroute:sapp-ui-android`](https://github.com/Goodneo-Solutions/sapp-releases) (Maven) | Jetpack Compose UI kit: Android 7+ | 0.2.6 |
-| `@superrouteca/sapp-react-native/ui` | React Native UI kit | 0.2.6 |
-| [`Superroute.SApp.Wpf`](https://www.nuget.org/packages/Superroute.SApp.Wpf) / [`Superroute.SApp.WinForms`](https://www.nuget.org/packages/Superroute.SApp.WinForms) (NuGet) | WPF and WinForms UI kits over `Superroute.SApp.UI` | 0.2.6 |
+| [`@superrouteca/sapp`](https://www.npmjs.com/package/@superrouteca/sapp) | JavaScript and TypeScript: web, Node 20+, React Native | 0.2.7 |
+| [`@superrouteca/sapp-react`](https://www.npmjs.com/package/@superrouteca/sapp-react) | React: provider and hooks | 0.2.7 |
+| [`@superrouteca/sapp-react-native`](https://www.npmjs.com/package/@superrouteca/sapp-react-native) | React Native: hooks, secure token store | 0.2.7 |
+| [`sapp`](https://pub.dev/packages/sapp) | Dart and Flutter | 0.2.7 |
+| [`SApp`](https://github.com/Goodneo-Solutions/sapp-releases) (Swift Package Manager) | iOS 15+, macOS 12+ | 0.2.7 |
+| [`ca.superroute:sapp` / `sapp-android`](https://github.com/Goodneo-Solutions/sapp-releases) (Maven) | Kotlin on the JVM and Android 7+ | 0.2.7 |
+| [`Superroute.SApp`](https://www.nuget.org/packages/Superroute.SApp) (NuGet) | .NET 8: Windows apps and servers | 0.2.7 |
+| [`superroute-sapp`](https://pypi.org/project/superroute-sapp/) (PyPI, `import sapp`) | Python 3.9+: servers and scripts | 0.2.7 |
+| [`superroute/sapp`](https://packagist.org/packages/superroute/sapp) (Packagist) | PHP 8.1+: servers | 0.2.7 |
+| [`github.com/Goodneo-Solutions/sapp-releases/go`](https://github.com/Goodneo-Solutions/sapp-releases/tree/main/go) | Go 1.21+: servers | 0.2.7 |
+| [`ca.superroute:sapp-java`](https://github.com/Goodneo-Solutions/sapp-releases) (Maven) | Java 17+: servers, no dependencies | 0.2.7 |
+| [`sapp_ui`](https://pub.dev/packages/sapp_ui) | Flutter UI kit: sign-in, notifications, wallet, orders, returns, store, group buy, driver | 0.2.7 |
+| [`@superrouteca/sapp-ui`](https://www.npmjs.com/package/@superrouteca/sapp-ui) | Web UI kit: the same components as custom elements | 0.2.7 |
+| `@superrouteca/sapp-react/ui` | React components over the web UI kit | 0.2.7 |
+| [`SAppUI`](https://github.com/Goodneo-Solutions/sapp-releases) (Swift Package Manager) | SwiftUI UI kit: iOS 15+, macOS 12+ | 0.2.7 |
+| [`ca.superroute:sapp-ui-android`](https://github.com/Goodneo-Solutions/sapp-releases) (Maven) | Jetpack Compose UI kit: Android 7+ | 0.2.7 |
+| `@superrouteca/sapp-react-native/ui` | React Native UI kit | 0.2.7 |
+| [`Superroute.SApp.Wpf`](https://www.nuget.org/packages/Superroute.SApp.Wpf) / [`Superroute.SApp.WinForms`](https://www.nuget.org/packages/Superroute.SApp.WinForms) (NuGet) | WPF and WinForms UI kits over `Superroute.SApp.UI` | 0.2.7 |
 
 Every package of a release carries the same version. Version numbers never contain the digits 3 or 4.
 
@@ -160,11 +160,44 @@ Keystore, through flutter_secure_storage): `PartnerClient(…, tokenStore: Secur
 extra query, retries, `SuperrouteException`) for a package that adds a connection profile over the same core; apps use
 `package:sapp/sapp.dart`.
 
+### Post-quantum connections in Flutter apps
+
+In a Flutter app, give the client an `http.Client` on the platform's network stack — URLSession on iOS and macOS,
+Cronet on Android — which offers post-quantum key exchange (X25519MLKEM768); package:http's default client (dart:io)
+offers it only from Dart 3.14 (Flutter 3.50) on. This package stays pure Dart, so the app adds the two plugins
+(`cronet_http: ^1.10.2`, `cupertino_http: ^3.1.1`; Flutter 3.50.2 or later, Android `minSdk` 24) and makes the client:
+
+```dart
+import 'dart:io' show Platform;
+
+import 'package:cronet_http/cronet_http.dart';
+import 'package:cupertino_http/cupertino_http.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/io_client.dart';
+
+http.Client platformHttpClient() {
+  try {
+    if (Platform.isIOS || Platform.isMacOS) return CupertinoClient.defaultSessionConfiguration();
+    if (Platform.isAndroid) {
+      final engine = CronetEngine.build(cacheMode: CacheMode.disabled, enableHttp2: true, enableBrotli: true);
+      return CronetClient.fromCronetEngine(engine, closeEngine: true);
+    }
+  } catch (_) {} // no Google Play services / no Cronet
+  return IOClient(); // Windows, Linux, and any device without Cronet
+}
+```
+
+An app that also builds for the web keeps this function in a file imported only off the web
+(`import 'platform_http_io.dart' if (dart.library.js_interop) 'platform_http_web.dart';`, the web file returning
+`http.Client()`).
+
+Then pass it: `PartnerClient(…, httpClient: platformHttpClient())`; every call of that client goes through it.
+
 ## Swift
 
 ```swift
 // Package.swift
-.package(url: "https://github.com/Goodneo-Solutions/sapp-releases", from: "0.2.6")
+.package(url: "https://github.com/Goodneo-Solutions/sapp-releases", from: "0.2.7")
 // in the target: .product(name: "SApp", package: "sapp-releases"), and .product(name: "SAppUI", package: "sapp-releases") for the UI kit
 ```
 
@@ -198,8 +231,8 @@ dependencyResolutionManagement {
 }
 
 // build.gradle.kts: ca.superroute:sapp on the JVM, sapp-android on Android, sapp-ui-android for the Compose kit
-implementation("ca.superroute:sapp-android:0.2.6")
-implementation("ca.superroute:sapp-ui-android:0.2.6")
+implementation("ca.superroute:sapp-android:0.2.7")
+implementation("ca.superroute:sapp-ui-android:0.2.7")
 ```
 
 ```kotlin
@@ -278,7 +311,7 @@ Answers decode into `any` (numbers as `float64`). Failures are `*sapp.Error`.
 
 ```java
 // build.gradle.kts: repositories { maven("https://goodneo-solutions.github.io/sapp-releases/maven") }
-implementation("ca.superroute:sapp-java:0.2.6")
+implementation("ca.superroute:sapp-java:0.2.7")
 
 PartnerClient sr = PartnerClient.builder("p_acme_parcels").clientCode("k3m9q2").appKey("sp_appkey_…").build();
 sr.signInWithIdToken(googleIdToken);
